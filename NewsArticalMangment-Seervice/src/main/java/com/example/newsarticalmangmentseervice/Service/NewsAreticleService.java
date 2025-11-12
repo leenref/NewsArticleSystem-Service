@@ -22,7 +22,7 @@ public class NewsAreticleService {
     public boolean updateNews(String id, NewsArticle newsArticle){
         for(int i=0; i< newsArticles.size();i++){
             if(newsArticles.get(i).getId().equals(id)){
-                newsArticles.add(i,newsArticle);
+                newsArticles.set(i,newsArticle);
                 return true;
             }
         }
@@ -72,3 +72,4 @@ public class NewsAreticleService {
 
 
 }
+
